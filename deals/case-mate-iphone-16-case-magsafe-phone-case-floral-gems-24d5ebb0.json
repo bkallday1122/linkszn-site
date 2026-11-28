@@ -1,0 +1,34 @@
+{
+  "title": "Case-Mate iPhone 16 Case - MagSafe Phone Case - Floral Gems",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0DBXDMX4X?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/71xR9L+LV-L.jpg",
+  "price": 10.2,
+  "comparisons": [
+    {
+      "store": "Walmart marketplace",
+      "price": 24.95,
+      "url": "https://www.walmart.com/ip/Case-Mate-Apple-iPhone-16-MagSafe-Compatible-Case-Floral-Gems/11467559708",
+      "checked_at": "2026-11-28T16:50:55-05:00",
+      "notes": "gtin match 840171740172, in stock",
+      "available": true,
+      "matching": true
+    },
+    {
+      "store": "Target",
+      "price": 24.95,
+      "url": "https://www.target.com/p/case-mate-case-for-magsafe-for-apple-iphone-16-floral-gems/-/A-1002642050",
+      "checked_at": "2026-11-28T16:51:14-05:00",
+      "notes": "UPC match 840171740172, in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 59,
+  "posted_at": "2026-11-28T16:51:38-05:00",
+  "checked_at": "2026-11-28T16:51:24-05:00",
+  "writeup": "This is Case-Mate's Floral Gems case for the iPhone 16, built with MagSafe magnets so it snaps onto magnetic chargers and wallets. It is new and priced at $10.20 on Amazon, while Target and Walmart's marketplace both list the same model at $24.95. It only fits the standard iPhone 16, not the Plus or Pro sizes.",
+  "condition": "new",
+  "amazon_asin": "B0DBXDMX4X",
+  "kind": "new"
+}
