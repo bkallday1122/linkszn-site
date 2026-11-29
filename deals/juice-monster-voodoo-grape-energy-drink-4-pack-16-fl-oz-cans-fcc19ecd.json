@@ -1,0 +1,29 @@
+{
+  "title": "Juice Monster Voodoo Grape Energy Drink, 4 Pack, 16 fl oz Cans",
+  "source": "walmart",
+  "source_url": "https://www.walmart.com/ip/Juice-Monster-Voodoo-Grape-Energy-Drink-4-Pack-16-fl-oz-Can/17300623515",
+  "image": "https://i5.walmartimages.com/seo/Juice-Monster-Voodoo-Grape-Energy-Drink-4-Pack-16-fl-oz-Can_6374edc6-b792-45c9-9874-0a7d256dae80.6bfc2c30c40f5a97ae9af0ca1b328663.jpeg",
+  "price": 2.78,
+  "comparisons": [
+    {
+      "store": "Kroger",
+      "price": 9.99,
+      "url": "https://www.kroger.com/p/juice-monster-voodoo-grape-6-4-16oz/0007084789988",
+      "checked_at": "2026-11-29T06:24:00+00:00",
+      "notes": "Same 4 x 16 fl oz pack, matched by UPC 070847899884; store pickup available",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 72,
+  "posted_at": "2026-11-29T06:29:00+00:00",
+  "checked_at": "2026-11-29T06:27:52+00:00",
+  "writeup": "A four-pack of Juice Monster Voodoo Grape (16 fl oz cans, UPC 070847899884) is $2.78 at Walmart, sold and shipped by Walmart itself, down from the $9.48 it listed before. Kroger charges $9.99 for the same four-pack, so this works out to about 70 cents a can. Walmart caps it at 12 packs per order.",
+  "category": "Grocery",
+  "condition": "New",
+  "notes": "Walmart's price was read for its default location (Jensen Beach, FL), and store pricing can differ by area. Limit 12 per order. Shipping is free on orders of $35 or more or with Walmart+; store pickup is free.",
+  "kind": "new",
+  "walmart_item_id": "17300623515",
+  "upc": "070847899884",
+  "seller": "Walmart.com"
+}
