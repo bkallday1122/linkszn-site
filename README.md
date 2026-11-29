@@ -8,6 +8,7 @@ Astro static deals site for https://linkszn.com. Contact: linkszn@fastmail.com.
 npm ci
 npm run dev -- --host 127.0.0.1
 npm run build
+npm test
 python3 -m unittest discover -s tests
 ```
 
@@ -44,6 +45,6 @@ About, Contact, Affiliate Disclosure, Privacy, Terms, sitemap and robots are inc
 
 Amazon-origin deals use `"source": "amazon"` with the Associates buy link above. Templates label the price “at Amazon”, keep the standard affiliate disclosure, and do not render a separate “Compare at Amazon” block. Internal fields such as `reference_price` are stripped before the public JSON is committed.
 
-### Amazon comparison links (Woot deals)
+### Amazon affiliate row (every non-Amazon deal)
 
-Optional `amazon_asin` and `amazon_match_notes` fields add a clearly disclosed “Check price on Amazon” link on Woot deal pages. Verify the exact model, color, size and pack quantity before supplying the ASIN; record the match date in `amazon_match_checked_at`. The template uses public Associates tag `linksznn-20` centrally in `src/lib/affiliates.ts`. Do not put Amazon prices in this field or the write-up; approved price-data integration is required before displaying Amazon prices. Amazon links do not affect the existing savings calculation. `publish_deal.py` preserves these fields and rejects malformed ASINs.
+Optional `amazon_asin` and `amazon_match_notes` fields add a “Check price on Amazon” row in the price-check table, directly under the source retailer, on every non-Amazon deal page (Woot, Walmart, Target, and future sources). The row links to `https://www.amazon.com/dp/<ASIN>?tag=linksznn-20` and must never display an Amazon price. The details cell is “Affiliate link — we may earn a commission.” When the source itself is Amazon, the source row already covers the buy link; do not add a second Amazon row. If no exact verified ASIN exists, omit the row. Verify the exact model, color, size and pack quantity before supplying the ASIN; record the match date in `amazon_match_checked_at`. The template uses public Associates tag `linksznn-20` centrally in `src/lib/affiliates.ts`. Amazon links do not affect the existing savings calculation. `publish_deal.py` preserves these fields and rejects malformed ASINs.

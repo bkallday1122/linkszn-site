@@ -133,4 +133,26 @@ class ValidationTests(unittest.TestCase):
   d['comparisons'][0]['url']='https://www.walmart.com/ip/y/1234567'
   with self.assertRaises(ValueError): p.validate(d)
 
+
+ def test_non_amazon_sources_preserve_amazon_asin_without_price_fields(self):
+  notes='Exact model and color match, verified against UPC'
+  for src, extra in (
+    ('woot', dict(woot_url='https://sellout.woot.com/offers/example')),
+    ('walmart', dict(source='walmart', source_url='https://www.walmart.com/ip/Some-Item/17300623515')),
+    ('target', dict(source='target', source_url='https://www.target.com/p/some-item/-/A-1011280320')),
+  ):
+   d=copy.deepcopy(self.d)
+   if src!='woot': d.pop('woot_url')
+   d.update(amazon_asin='B0DW973ZKN', amazon_match_notes=notes, amazon_match_checked_at=self.d['checked_at'], **extra)
+   p.validate(d)
+   pub=p.public_deal(d)
+   self.assertEqual(pub['amazon_asin'],'B0DW973ZKN')
+   self.assertEqual(pub['amazon_match_notes'],notes)
+   self.assertNotIn('amazon_price', pub)
+   self.assertNotIn('reference_price', pub)
+   if src=='woot':
+    self.assertNotIn('source', pub)
+   else:
+    self.assertEqual(pub['source'],src)
+
 if __name__=='__main__': unittest.main()
