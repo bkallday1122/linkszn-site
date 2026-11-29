@@ -1,0 +1,15 @@
+{
+  "title": "GMKtec Mini PC, G3 Ultra Intel Pentium Gold 7505 16GB LPDDR4 RAM 512GB SSD",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0GHDTHM53?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/71iLdJjq5OL.jpg",
+  "price": 294.49,
+  "comparisons": [],
+  "posted_at": "2026-11-29T05:47:15-05:00",
+  "checked_at": "2026-11-29T05:39:00-05:00",
+  "writeup": "This small GMKtec mini PC uses an Intel Pentium Gold 7505 with 16GB of memory and a 512GB SSD, and one buyer on Amazon's Dutch site put Proxmox on it, moved his Raspberry Pi Home Assistant setup over, and also runs a WordPress VM and a Windows 11 test VM at roughly 5 to 6 percent CPU, saying Home Assistant is faster and starts quicker than on the Pi. Know the limits: it has only 2 cores, the 16GB of memory is soldered and cannot be upgraded, and an extra M.2 slot is there for more storage. We have not found another store selling it for less, so that is unverified. Price seen 5:39 AM ET and may change.",
+  "category": "Useful pick",
+  "condition": "new",
+  "amazon_asin": "B0GHDTHM53",
+  "kind": "useful_pick"
+}
