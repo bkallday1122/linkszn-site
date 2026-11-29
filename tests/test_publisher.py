@@ -103,4 +103,20 @@ class ValidationTests(unittest.TestCase):
   with self.assertRaises(ValueError): p.validate(self.d)
 
 
+ def test_walmart_source_deal(self):
+  d=copy.deepcopy(self.d); d.pop('woot_url')
+  d.update(source='walmart', source_url='https://www.walmart.com/ip/Some-Item-4-Pack/17300623515?classType=VARIANT&athbdg=L1200', kind='new')
+  p.validate(d)
+  self.assertEqual(d['source_url'],'https://www.walmart.com/ip/Some-Item-4-Pack/17300623515')
+  self.assertEqual(d['walmart_item_id'],'17300623515')
+  pub=p.public_deal(d); self.assertEqual(pub['source'],'walmart'); self.assertNotIn('woot_url',pub)
+  self.assertEqual(p.validate(copy.deepcopy(d)),p.validate(copy.deepcopy(d)))
+ def test_walmart_rejects_bad_host_and_self_comparison(self):
+  for bad in ('https://walmart.com.evil.example/ip/1/17300623515','https://www.walmart.com/search?q=x'):
+   d=copy.deepcopy(self.d); d.pop('woot_url'); d.update(source='walmart', source_url=bad)
+   with self.assertRaises(ValueError): p.validate(d)
+  d=copy.deepcopy(self.d); d.pop('woot_url'); d.update(source='walmart', source_url='https://www.walmart.com/ip/x/17300623515')
+  d['comparisons'][0]['url']='https://www.walmart.com/ip/y/1234567'
+  with self.assertRaises(ValueError): p.validate(d)
+
 if __name__=='__main__': unittest.main()
