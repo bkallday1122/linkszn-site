@@ -1,0 +1,25 @@
+{
+  "title": "Dell Pro 4-in-1 USB-C Travel Hub DA225, 4K HDMI, USB-A, Plug and Play",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0FQXHW8BV?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/51brVh4ssGL.jpg",
+  "price": 14.99,
+  "comparisons": [
+    {
+      "store": "Target",
+      "price": 27.99,
+      "url": "https://www.target.com/p/dell-pro-4-in-1-usb-c-travel-hub-for-monitor-webcam-speaker-4-port-s-usb-3-2-gen-1-type-c-4k-60hz-4k-uhd-3840-x-2160-3-x-usb-ports/-/A-1012859209",
+      "checked_at": "2026-11-29T08:47:11-05:00",
+      "notes": "target_upc_search, UPC 884116493822, model DA225",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 46,
+  "posted_at": "2026-11-29T08:48:00-05:00",
+  "checked_at": "2026-11-29T08:47:33-05:00",
+  "writeup": "Dell's DA225 travel hub turns a single USB-C port into a 4K HDMI output plus USB-A and USB-C ports, with plug-and-play setup and no drivers to install. It is $14.99 new right now, while Target lists the same model at $27.99, about 46% below and a $13 difference. Handy for a laptop that only has one or two ports.",
+  "condition": "new",
+  "amazon_asin": "B0FQXHW8BV",
+  "kind": "new"
+}
