@@ -1,0 +1,25 @@
+{
+  "title": "Coppertone Tanning Sunscreen Spray SPF 15, 5.5 FL OZ",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0756K27WB?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/61oITDhgpfL.jpg",
+  "price": 4.49,
+  "comparisons": [
+    {
+      "store": "Target",
+      "price": 7.99,
+      "url": "https://www.target.com/p/coppertone-tanning-sunscreen-spray-water-resistant-spray-sunscreen-spf-15-5-5oz/-/A-51292802",
+      "checked_at": "2026-11-29T11:05:20-05:00",
+      "notes": "UPC 041100006813 match, in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 43,
+  "posted_at": "2026-11-29T11:07:00-05:00",
+  "checked_at": "2026-11-29T11:05:44-05:00",
+  "writeup": "Coppertones Tanning spray in SPF 15 is a lighter-protection, water-resistant sunscreen in a 5.5 ounce can, aimed at people who want a bit of color while still covering up. It is back in stock new at $4.49, while Target lists the same can at $7.99, about 43% below and a $3.50 difference. Handy to stash for a winter trip.",
+  "condition": "new",
+  "amazon_asin": "B0756K27WB",
+  "kind": "restock"
+}
