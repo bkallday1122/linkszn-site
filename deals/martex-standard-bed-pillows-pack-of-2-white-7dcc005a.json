@@ -1,0 +1,25 @@
+{
+  "title": "Martex Standard Bed Pillows, Pack of 2, White",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0F9FQLRRZ?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/61IhjipglVL.jpg",
+  "price": 7.65,
+  "comparisons": [
+    {
+      "store": "Target",
+      "price": 40,
+      "url": "https://www.target.com/p/martex-sweet-dreams-twin-pack-white-standard-pillow/-/A-1006037516",
+      "checked_at": "2026-11-29T11:45:10-05:00",
+      "notes": "UPC 088377054031 match, in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 80,
+  "posted_at": "2026-11-29T11:47:00-05:00",
+  "checked_at": "2026-11-29T11:46:03-05:00",
+  "writeup": "Martex standard bed pillows come as a pack of two in white, a basic fill-and-sleep pair for a guest room, dorm bed or a spare set to rotate in. It is back in stock new at $7.65 for both, while Target lists the same Martex twin pack at $40, about 80% below and a savings of roughly $32. Pillows this cheap tend to sell through fast.",
+  "condition": "new",
+  "amazon_asin": "B0F9FQLRRZ",
+  "kind": "restock"
+}
