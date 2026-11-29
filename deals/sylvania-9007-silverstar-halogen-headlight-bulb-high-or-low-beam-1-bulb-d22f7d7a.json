@@ -1,0 +1,25 @@
+{
+  "title": "SYLVANIA 9007 SilverStar Halogen Headlight Bulb, High or Low Beam, 1 Bulb",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B000AMW0GK?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/71p1-OQygVL.jpg",
+  "price": 9.99,
+  "comparisons": [
+    {
+      "store": "Walmart",
+      "price": 23.75,
+      "url": "https://www.walmart.com/ip/SYLVANIA-9007-SilverStar-Halogen-Headlight-Bulb-1-Pack/5120361726",
+      "checked_at": "2026-11-29T04:46:13+00:00",
+      "notes": "Matched by GTIN 046135321078, in stock, sold by Walmart, new",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 57,
+  "posted_at": "2026-11-29T04:47:10.539Z",
+  "checked_at": "2026-11-29T04:46:58+00:00",
+  "writeup": "A single Sylvania SilverStar 9007 halogen headlight bulb (model 9007ST.BP, GTIN 046135321078) that works as either the high or low beam, new for $9.99 on Amazon. Walmart sells the same bulb for $23.75, so this is about 58% less. Check that your vehicle takes a 9007 (HB5) bulb before ordering. Price seen at 10:50 PM ET on Nov 28.",
+  "condition": "new",
+  "amazon_asin": "B000AMW0GK",
+  "kind": "new"
+}
