@@ -23,7 +23,7 @@ PUBLIC_KEYS=(
     'title','source','source_url','woot_url','image','price','comparisons','pct_below',
     'posted_at','checked_at','writeup','category','condition','notes','expires_at',
     'amazon_asin','amazon_match_notes','amazon_match_checked_at','kind',
-    'promo_code','woot_price','promo_expires','walmart_item_id','upc','seller',
+    'promo_code','woot_price','promo_expires','walmart_item_id','upc','seller','target_tcin',
 )
 
 def short_code(slug, mapping):
@@ -99,21 +99,45 @@ def normalize_walmart(d):
     d['source_url']=f'https://www.walmart.com{urlparse(raw).path.rstrip("/")}'
     return d
 
+TARGET_P_RE=re.compile(r'^/p/(?:[^/]+/)?-/A-(\d{6,12})/?$')
+
+def target_host(value):
+    host=(urlparse(value).hostname or '').lower()
+    return host=='target.com' or host.endswith('.target.com')
+
+def normalize_target(d):
+    """Target-sourced deal: canonical https://www.target.com/p/<slug>/-/A-<tcin>, no tracking params."""
+    if 'image' not in d and isinstance(d.get('image_url'), str) and d['image_url'].strip():
+        d['image']=d['image_url']
+    raw=d.get('source_url') or ''
+    url(raw)
+    if not target_host(raw): raise ValueError('Target source_url must point to target.com')
+    m=TARGET_P_RE.match(urlparse(raw).path or '')
+    if not m: raise ValueError('Target source_url must be a /p/.../-/A-<tcin> product page')
+    tcin=str(d.get('target_tcin') or m.group(1))
+    if tcin!=m.group(1): raise ValueError('target_tcin does not match source_url')
+    d['target_tcin']=tcin
+    d['source']='target'
+    d['source_url']=f'https://www.target.com{urlparse(raw).path.rstrip("/")}'
+    return d
+
 def source_of(d):
     s=str(d.get('source') or '').strip().lower()
-    if s in ('amazon','woot','walmart'): return s
+    if s in ('amazon','woot','walmart','target'): return s
     if d.get('woot_url'): return 'woot'
     if d.get('source_url') or d.get('amazon_asin'): return 'amazon'
     return 'woot'
 
 def buy_url_of(d):
-    return d['source_url'] if source_of(d) in ('amazon','walmart') else d['woot_url']
+    return d['source_url'] if source_of(d) in ('amazon','walmart','target') else d['woot_url']
 
 def slug_hash_url(d):
     if source_of(d)=='amazon':
         return f'https://www.amazon.com/dp/{d["amazon_asin"]}'
     if source_of(d)=='walmart':
         return f'https://www.walmart.com/ip/{d["walmart_item_id"]}'
+    if source_of(d)=='target':
+        return f'https://www.target.com/p/-/A-{d["target_tcin"]}'
     return d['woot_url'].split('?')[0]
 
 def public_deal(d):
@@ -125,6 +149,10 @@ def public_deal(d):
         out.pop('woot_url', None)
     elif source_of(d)=='walmart':
         out['source']='walmart'
+        out['source_url']=d['source_url']
+        out.pop('woot_url', None)
+    elif source_of(d)=='target':
+        out['source']='target'
         out['source_url']=d['source_url']
         out.pop('woot_url', None)
     else:
@@ -162,8 +190,8 @@ def validate(d):
         strings=('title','writeup','image','source_url','posted_at','checked_at')
         if str(d.get('kind') or '').strip().lower()!='useful_pick':
             required=required+('comparisons','pct_below')
-    elif src=='walmart':
-        normalize_walmart(d)
+    elif src in ('walmart','target'):
+        normalize_walmart(d) if src=='walmart' else normalize_target(d)
         required=('title','source_url','image','price','posted_at','writeup','checked_at')
         strings=('title','writeup','image','source_url','posted_at','checked_at')
         if str(d.get('kind') or '').strip().lower()!='useful_pick':
@@ -177,9 +205,9 @@ def validate(d):
         if k not in d: raise ValueError(f'Missing {k}')
     for k in strings:
         if not isinstance(d[k],str) or not d[k].strip(): raise ValueError(f'Invalid {k}')
-    if src in ('amazon','walmart'):
+    if src in ('amazon','walmart','target'):
         url(d['source_url']); url(d['image']); price(d['price'])
-        if src=='walmart' and 'amazon_asin' in d:
+        if src in ('walmart','target') and 'amazon_asin' in d:
             if not isinstance(d['amazon_asin'], str) or not ASIN_RE.fullmatch(d['amazon_asin']):
                 raise ValueError('amazon_asin must be a 10-character Amazon product identifier')
             if not isinstance(d.get('amazon_match_notes'), str) or not d['amazon_match_notes'].strip():
@@ -223,6 +251,8 @@ def validate(d):
                 raise ValueError('Do not list Amazon as a comparison store or show Amazon comparison prices')
             if src=='walmart' and (walmart_host(c['url']) or re.fullmatch(r'walmart(\.com)?', store, re.I)):
                 raise ValueError('A Walmart-sourced deal cannot use Walmart itself as a comparison')
+            if src=='target' and (target_host(c['url']) or re.fullmatch(r'target(\.com)?', store, re.I)):
+                raise ValueError('A Target-sourced deal cannot use Target itself as a comparison')
             if amazon_host(c['url']) and src!='amazon':
                 raise ValueError('Do not use Amazon URLs as comparison prices')
             if amazon_host(c['url']) and src=='amazon':

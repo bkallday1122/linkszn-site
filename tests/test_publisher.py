@@ -111,6 +111,20 @@ class ValidationTests(unittest.TestCase):
   self.assertEqual(d['walmart_item_id'],'17300623515')
   pub=p.public_deal(d); self.assertEqual(pub['source'],'walmart'); self.assertNotIn('woot_url',pub)
   self.assertEqual(p.validate(copy.deepcopy(d)),p.validate(copy.deepcopy(d)))
+ def test_target_source_deal(self):
+  d=copy.deepcopy(self.d); d.pop('woot_url')
+  d.update(source='target', source_url='https://www.target.com/p/rubbermaid-30pc-easy-store/-/A-1011280320?preselect=1#lnk=sametab', kind='new')
+  p.validate(d)
+  self.assertEqual(d['source_url'],'https://www.target.com/p/rubbermaid-30pc-easy-store/-/A-1011280320')
+  self.assertEqual(d['target_tcin'],'1011280320')
+  pub=p.public_deal(d); self.assertEqual(pub['source'],'target'); self.assertNotIn('woot_url',pub)
+ def test_target_rejects_bad_host_and_self_comparison(self):
+  for bad in ('https://target.com.evil.example/p/x/-/A-1011280320','https://www.target.com/s?searchTerm=x'):
+   d=copy.deepcopy(self.d); d.pop('woot_url'); d.update(source='target', source_url=bad)
+   with self.assertRaises(ValueError): p.validate(d)
+  d=copy.deepcopy(self.d); d.pop('woot_url'); d.update(source='target', source_url='https://www.target.com/p/x/-/A-1011280320')
+  d['comparisons'][0]['url']='https://www.target.com/p/y/-/A-123456'
+  with self.assertRaises(ValueError): p.validate(d)
  def test_walmart_rejects_bad_host_and_self_comparison(self):
   for bad in ('https://walmart.com.evil.example/ip/1/17300623515','https://www.walmart.com/search?q=x'):
    d=copy.deepcopy(self.d); d.pop('woot_url'); d.update(source='walmart', source_url=bad)
