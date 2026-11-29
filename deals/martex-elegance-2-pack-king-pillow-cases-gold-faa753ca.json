@@ -1,0 +1,34 @@
+{
+  "title": "Martex Elegance 2 Pack King Pillow Cases, Gold",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B07X26TV7C?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/617Dimgv6XL.jpg",
+  "price": 8.39,
+  "comparisons": [
+    {
+      "store": "Walmart",
+      "price": 19.99,
+      "url": "https://www.walmart.com/ip/Martex-King-Satin-Pillowcases-2-Pack-Silky-Smooth-Champagne/696936436",
+      "checked_at": "2026-11-29T07:40:19-05:00",
+      "notes": "GTIN 028828336804 match, in stock",
+      "available": true,
+      "matching": true
+    },
+    {
+      "store": "Target",
+      "price": 19.99,
+      "url": "https://www.target.com/p/martex-elegance-satin-champagne-king-pillowcases/-/A-1014845531",
+      "checked_at": "2026-11-29T07:40:24-05:00",
+      "notes": "UPC search match, in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 58,
+  "posted_at": "2026-11-29T07:40:48-05:00",
+  "checked_at": "2026-11-29T07:40:29-05:00",
+  "writeup": "Back in stock: a two-pack of Martex Elegance satin king pillowcases in gold at $8.39 new. Walmart and Target both list the matching Satin Solid pillowcase pair at $19.99, so this is about 58% below the going store price, a saving of roughly $11.60. Price seen 6:43 AM ET and may change.",
+  "condition": "new",
+  "amazon_asin": "B07X26TV7C",
+  "kind": "restock"
+}
