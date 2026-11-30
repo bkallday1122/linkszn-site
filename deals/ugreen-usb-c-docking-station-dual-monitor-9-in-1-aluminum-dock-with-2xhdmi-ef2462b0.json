@@ -1,0 +1,15 @@
+{
+  "title": "UGREEN USB C Docking Station Dual Monitor, 9-in-1 Aluminum Dock with 2xHDMI",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0G92M3TC7?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/61VCjJ2bwlL.jpg",
+  "price": 27.99,
+  "comparisons": [],
+  "posted_at": "2026-11-30T16:50:00-05:00",
+  "checked_at": "2026-11-30T16:44:00-05:00",
+  "writeup": "One cable from a Windows laptop to two separate HDMI monitors is what this dock is for, and it only works if the laptop's USB-C port supports DisplayPort MST. On a MacBook both screens show the same mirrored image, which UGREEN's own listing says, so Mac users wanting two independent screens need a DisplayLink dock instead. Amazon reviewers are split: some run two monitors fine, one says the second display never appeared or stayed stable on a Windows laptop, and another reports it dropping connection after three months. The $27.99 is the Prime price, and the wall charger and cable are not included.",
+  "category": "Useful pick",
+  "condition": "new",
+  "amazon_asin": "B0G92M3TC7",
+  "kind": "useful_pick"
+}
