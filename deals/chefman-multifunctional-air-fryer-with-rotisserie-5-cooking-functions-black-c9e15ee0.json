@@ -1,0 +1,29 @@
+{
+  "title": "Chefman Multifunctional Air Fryer+ with Rotisserie, 5 Cooking Functions, Black",
+  "source": "walmart",
+  "source_url": "https://www.walmart.com/ip/Chefman-13-Quart-Multifunctional-Air-Fryer-with-5-Cooking-Functions-Black/18643169048",
+  "image": "https://i5.walmartimages.com/seo/Chefman-13-Quart-Multifunctional-Air-Fryer-with-5-Cooking-Functions-Black_ef02aff4-829b-4a9d-92b3-4c20ea9a429d.19f56b35a3e495a64fc044b6184a277c.jpeg",
+  "price": 49.0,
+  "comparisons": [
+    {
+      "store": "Target",
+      "price": 89.99,
+      "url": "https://www.target.com/p/-/A-1007954864",
+      "checked_at": "2026-11-30T18:24:44+00:00",
+      "notes": "Same UPC 810170925870, sold and shipped by Chefman Direct through Target; in stock to ship. Target titles it 13-Quart while Walmart says 14-Quart; Target's separate 14-Quart listing (UPC 810170926143) is also $89.99 but out of stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 45,
+  "posted_at": "2026-11-30T18:24:44+00:00",
+  "checked_at": "2026-11-30T18:24:44+00:00",
+  "writeup": "Chefman's Air Fryer+ oven is $49 at Walmart, sold and shipped by Walmart. It has five cooking modes (air fry, bake, broil, reheat, dehydrate), three rack positions and a rotisserie spit with a rotate function. Chefman's own Target storefront sells the same UPC for $89.99.",
+  "category": "Kitchen",
+  "condition": "New",
+  "notes": "Capacity labeling conflict: Walmart lists 14 qt (model RJ38-RDO-14P) but the same UPC is titled 13-Quart at Target. Ships only (pickup out of stock at Walmart's default location).",
+  "kind": "new",
+  "walmart_item_id": "18643169048",
+  "upc": "810170925870",
+  "seller": "Walmart.com"
+}
