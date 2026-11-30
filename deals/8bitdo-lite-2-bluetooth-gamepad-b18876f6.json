@@ -1,0 +1,26 @@
+{
+  "title": "8BitDo Lite 2 Bluetooth Gamepad",
+  "woot_url": "https://electronics.woot.com/offers/8bitdo-lite-2-bluetooth-gamepad-4",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/18bc0209-cb0e-421c-9eea-3fd41d9dbe04._AC_SR882,441_.png",
+  "price": 9.99,
+  "comparisons": [
+    {
+      "store": "8Bitdo",
+      "price": 34.99,
+      "url": "https://shop.8bitdo.com/products/8bitdo-lite-2-bluetooth-gamepad-for-switch-android-and-raspberry-pi",
+      "checked_at": "2026-11-30T01:10:13-05:00",
+      "notes": "Manufacturer store listing for the same Lite 2 gamepad, in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 71,
+  "posted_at": "2026-11-30T01:10:13-05:00",
+  "checked_at": "2026-11-30T01:10:13-05:00",
+  "writeup": "The 8BitDo Lite 2 is a pocket-size Bluetooth gamepad that pairs with Nintendo Switch, Android phones and Raspberry Pi. Woot has it at $9.99 versus $34.99 at 8Bitdo's own store, about 71% less. Woot shows only one left with a limit of one per customer.",
+  "condition": "New",
+  "amazon_asin": "B0B3DKMS13",
+  "amazon_match_notes": "ASIN verified by price checker for this exact model",
+  "amazon_match_checked_at": "2026-11-30T01:10:13-05:00",
+  "kind": "new"
+}
