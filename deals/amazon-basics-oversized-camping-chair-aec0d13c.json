@@ -1,0 +1,24 @@
+{
+  "title": "Amazon Basics Oversized Camping Chair",
+  "woot_url": "https://sport.woot.com/offers/amazon-basics-oversized-camping-chair-2",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/c792c064-2d72-48a2-889a-85be5f1cbdaf._AC_SR882,441_.png",
+  "price": 19.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 49.99,
+      "url": "https://sport.woot.com/offers/amazon-basics-oversized-camping-chair-2",
+      "checked_at": "2026-12-01T01:05:18-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 60,
+  "posted_at": "2026-12-01T01:05:18-05:00",
+  "checked_at": "2026-12-01T01:05:18-05:00",
+  "writeup": "The Amazon Basics oversized camping chair is $19.99 at Woot, 60% off the $49.99 Woot list price. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot doesn't state condition, about 4 were left when we saw it, and the limit is 10 per customer.",
+  "amazon_asin": "B0GJZ1DLGY",
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
+  "amazon_match_checked_at": "2026-12-01T01:05:18-05:00"
+}
