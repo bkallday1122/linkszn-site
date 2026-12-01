@@ -1,0 +1,26 @@
+{
+  "title": "Amazon Basics Replacement LG Cartridge",
+  "woot_url": "https://sellout.woot.com/offers/amazon-basics-replacement-lg-cartridge-1",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/6a646978-6e9c-440a-ab8a-9a18c2a2e318._AC_SR882,441_.png",
+  "price": 14.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 38.23,
+      "url": "https://sellout.woot.com/offers/amazon-basics-replacement-lg-cartridge-1",
+      "checked_at": "2026-12-01T12:21:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 60,
+  "posted_at": "2026-12-01T12:21:00-05:00",
+  "checked_at": "2026-12-01T12:21:00-05:00",
+  "writeup": "This is an Amazon Basics replacement cartridge sold for LG-brand units. Woot has it at $14.99, 60% off Woot's $38.23 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot limits purchases to 10 per customer.",
+  "condition": "New",
+  "amazon_asin": "B07CH3C296",
+  "amazon_match_notes": "ASIN from the Woot offer payload.",
+  "amazon_match_checked_at": "2026-12-01T12:21:00-05:00",
+  "kind": "new"
+}
