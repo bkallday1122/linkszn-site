@@ -8,17 +8,18 @@
       "store": "Woot list price",
       "price": 299.99,
       "url": "https://tools.woot.com/offers/towponics-48in-lighted-christmas-wreath-1",
-      "checked_at": "2026-12-01T01:05:52-05:00",
+      "checked_at": "2026-12-01T01:41:30-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 79,
-  "posted_at": "2026-12-01T01:05:52-05:00",
-  "checked_at": "2026-12-01T01:05:52-05:00",
-  "writeup": "A 48-inch pre-lit Christmas wreath from Towponics is $61.99 at Woot, 79% off the $299.99 Woot list price. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot doesn't state condition, 10+ were left when we saw it, and the limit is 10 per customer.",
+  "posted_at": "2026-12-01T01:41:30-05:00",
+  "checked_at": "2026-12-01T01:41:30-05:00",
+  "writeup": "A 48-inch pre-lit Christmas wreath from Towponics is $61.99 at Woot, 79% off the $299.99 Woot list price, about $238 saved. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot showed 10+ available when first seen, with a limit of 10 per customer.",
+  "condition": "New",
   "amazon_asin": "B0FG2P6YLV",
   "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
-  "amazon_match_checked_at": "2026-12-01T01:05:52-05:00"
+  "amazon_match_checked_at": "2026-12-01T01:41:30-05:00"
 }
