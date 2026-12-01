@@ -1,0 +1,26 @@
+{
+  "title": "Martha Stewart 2-Slice Toaster, Honeydew",
+  "woot_url": "https://sellout.woot.com/offers/martha-stewart-2-slice-toaster-honeydew-4",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/7d3923fd-2fef-488b-ba09-0a8de4aceba1._AC_SR882,441_.png",
+  "price": 35.7,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 59.99,
+      "url": "https://sellout.woot.com/offers/martha-stewart-2-slice-toaster-honeydew-4",
+      "checked_at": "2026-12-01T12:21:16-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 40,
+  "posted_at": "2026-12-01T12:21:16-05:00",
+  "checked_at": "2026-12-01T12:21:16-05:00",
+  "writeup": "Martha Stewart's two-slice toaster in a honeydew green finish is $35.70 at Woot, about 40% under Woot's $59.99 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot limits purchases to 3 per customer, and only one was showing when we checked.",
+  "condition": "New",
+  "amazon_asin": "B0GJFP7ZZ7",
+  "amazon_match_notes": "ASIN from the Woot offer payload (Martha Stewart 2-Slice Toaster, Honeydew).",
+  "amazon_match_checked_at": "2026-12-01T12:21:16-05:00",
+  "kind": "new"
+}
