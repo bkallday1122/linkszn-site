@@ -1,0 +1,26 @@
+{
+  "title": "Logitech POP Mechanical Keyboard (Spanish Layout)",
+  "woot_url": "https://computers.woot.com/offers/logitech-pop-mechanical-keyboard-spanish-layout-18",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/a86fbf06-5b78-4abb-9c02-defb6056098b._AC_SR882,441_.jpg",
+  "price": 19.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 69.99,
+      "url": "https://computers.woot.com/offers/logitech-pop-mechanical-keyboard-spanish-layout-18",
+      "checked_at": "2026-12-01T15:03:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 71,
+  "posted_at": "2026-12-01T15:03:00-05:00",
+  "checked_at": "2026-12-01T15:03:00-05:00",
+  "writeup": "This is the Spanish-layout version of Logitech's POP Mechanical keyboard, so the Spanish key legends, including the ñ, are printed on the keycaps. It is $19.99 at Woot against a $69.99 Woot list price, and purchases are limited to 3 per customer. No independent in-stock retailer was found, so the savings shown are against Woot's own list price rather than another store.",
+  "condition": "New",
+  "amazon_asin": "B0BMX9KRDN",
+  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
+  "amazon_match_checked_at": "2026-12-01T15:03:00-05:00",
+  "kind": "new"
+}
