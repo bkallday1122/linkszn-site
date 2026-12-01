@@ -8,18 +8,18 @@
       "store": "Woot list price",
       "price": 99.99,
       "url": "https://sport.woot.com/offers/dobyns-rods-maverick-casting-reel-6-51-rh-green-1",
-      "checked_at": "2026-12-01T01:02:16-05:00",
+      "checked_at": "2026-12-01T03:13:59-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 70,
-  "posted_at": "2026-12-01T01:04:50-05:00",
-  "checked_at": "2026-12-01T01:02:16-05:00",
-  "writeup": "The Dobyns Maverick 6.5:1 right-hand casting reel in green is $29.99 new at Woot, which is 70% off the $99.99 Woot list price. It is a size 100 baitcaster with a quick 6.5:1 retrieve aimed at bass and swimbait work. About 10 were left when we checked, with a limit of 10 per customer.",
+  "posted_at": "2026-12-01T03:13:59-05:00",
+  "checked_at": "2026-12-01T03:13:59-05:00",
+  "writeup": "Dobyns Rods' Maverick baitcasting reel, a 6.5:1 gear ratio right-hand retrieve in green, is $29.99 at Woot, 70% off the $99.99 Woot list price and about $70 saved. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot showed 10+ available when first seen, with a limit of 10 per customer.",
   "condition": "New",
   "amazon_asin": "B0D4WHL725",
-  "amazon_match_notes": "Verifier marked B0D4WHL725 as an exact ASIN match for the Maverick 6.5 Casting RH Green.",
-  "amazon_match_checked_at": "2026-12-01T01:02:16-05:00"
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
+  "amazon_match_checked_at": "2026-12-01T03:13:59-05:00"
 }
