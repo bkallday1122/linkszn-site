@@ -1,0 +1,26 @@
+{
+  "title": "TerraPrecis Instant Mushroom Coffee, 30 Packets",
+  "woot_url": "https://www.woot.com/offers/terraprecis-instant-mushroom-coffee-30-packets-1",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/42bc8517-a3c4-4c71-903b-3d7d7168dba1._AC_SR882,441_.png",
+  "price": 18.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 34.99,
+      "url": "https://www.woot.com/offers/terraprecis-instant-mushroom-coffee-30-packets-1",
+      "checked_at": "2026-12-01T11:42:57-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 45,
+  "posted_at": "2026-12-01T11:42:57-05:00",
+  "checked_at": "2026-12-01T11:42:57-05:00",
+  "writeup": "TerraPrecis Instant Mushroom Coffee comes as 30 single-serve packets, so there is nothing to brew: tear one open and stir it into hot water. Woot has it at $18.99 against its $34.99 list price, which works out to about 63 cents a cup. Woot caps it at 5 per customer, and 5+ were still showing when we checked.",
+  "condition": "New",
+  "amazon_asin": "B0GMGRBX5L",
+  "amazon_match_notes": "ASIN from Woot payload, verified by the scanner",
+  "amazon_match_checked_at": "2026-12-01T11:42:57-05:00",
+  "kind": "new"
+}
