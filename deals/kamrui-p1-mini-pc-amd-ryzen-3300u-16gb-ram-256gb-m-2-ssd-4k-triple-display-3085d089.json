@@ -1,0 +1,15 @@
+{
+  "title": "KAMRUI P1 Mini PC AMD Ryzen 3300U, 16GB RAM 256GB M.2 SSD, 4K Triple Display",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B0F83T6719?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/61xtrulJ5ML.jpg",
+  "price": 199.0,
+  "comparisons": [],
+  "posted_at": "2026-12-01T03:52:16-05:00",
+  "checked_at": "2026-12-01T03:44:00-05:00",
+  "writeup": "The KAMRUI P1 is a small Ryzen 3 3300U mini PC with 16GB of RAM that suits an always-on box for light jobs such as a file share, a media library or a Home Assistant host. Japanese site Garumax measured a NiPoGi P1 with the same 3300U chip at about 6 watts idle and 35 watts at full load, which is not a KAMRUI unit. The chip is dated and weak for games, and the SSD in that unit was SATA. Price is $199 with 16GB and a 256GB SSD.",
+  "category": "Useful pick",
+  "condition": "New",
+  "amazon_asin": "B0F83T6719",
+  "kind": "useful_pick"
+}
