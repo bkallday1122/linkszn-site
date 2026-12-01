@@ -8,19 +8,18 @@
       "store": "Woot list price",
       "price": 134.99,
       "url": "https://sport.woot.com/offers/sport-brella-sunsoul-folding-light-weight-chair-1",
-      "checked_at": "2026-12-01T01:06:00-05:00",
+      "checked_at": "2026-12-01T03:14:00-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 70,
-  "posted_at": "2026-12-01T01:06:00-05:00",
-  "checked_at": "2026-12-01T01:06:00-05:00",
-  "writeup": "The Sport-Brella SunSoul folding light-weight chair is $39.99 at Woot against a $134.99 Woot list price. Purchases are limited to 10 per customer and stock was down to 2 when checked. No independent in-stock retailer was found, so the savings shown are against Woot's own list price rather than another store.",
+  "posted_at": "2026-12-01T03:14:00-05:00",
+  "checked_at": "2026-12-01T03:14:00-05:00",
+  "writeup": "Sport-Brella's SunSoul folding chair is $39.99 at Woot, 70% off the $134.99 Woot list price, about $95 saved. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot showed only 2 left when checked, with a limit of 10 per customer.",
   "condition": "New",
   "amazon_asin": "B091FXJ59P",
-  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
-  "amazon_match_checked_at": "2026-12-01T01:06:00-05:00",
-  "kind": "new"
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
+  "amazon_match_checked_at": "2026-12-01T03:14:00-05:00"
 }
