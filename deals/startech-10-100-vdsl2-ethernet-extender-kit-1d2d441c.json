@@ -1,0 +1,25 @@
+{
+  "title": "StarTech 10/100 VDSL2 Ethernet Extender Kit",
+  "woot_url": "https://computers.woot.com/offers/startech-10-100-vdsl2-ethernet-extender-kit-2",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/559fd201-c7e5-4bea-8a24-7915a4950e15._AC_SR882,441_.png",
+  "price": 199.99,
+  "comparisons": [
+    {
+      "store": "StarTech",
+      "price": 345.99,
+      "url": "https://www.startech.com/en-us/networking-io/110vdslext",
+      "checked_at": "2026-12-01T15:20:00-05:00",
+      "notes": "Manufacturer store page, live fetch, in stock.",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 42,
+  "posted_at": "2026-12-01T15:28:30-05:00",
+  "checked_at": "2026-12-01T15:20:00-05:00",
+  "writeup": "Woot is selling the StarTech 10/100 VDSL2 Ethernet Extender Kit for $199.99, new, with a limit of 3 per customer. StarTech's own store lists the same kit in stock at $345.99, so Woot is about 42 percent below and saves roughly $146. Woot's list price shows $399.99. The kit is built to push a 10/100 Ethernet link over existing two-wire cabling.",
+  "condition": "New",
+  "amazon_asin": "B002CLKFTG",
+  "amazon_match_notes": "ASIN from Woot payload verified by the upstream checker as the same StarTech VDSL2 extender kit.",
+  "amazon_match_checked_at": "2026-12-01T15:20:00-05:00"
+}
