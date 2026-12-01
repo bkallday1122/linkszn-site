@@ -1,0 +1,26 @@
+{
+  "title": "Walker's Rechargeable Lightweight Hunting Earmuffs",
+  "woot_url": "https://sport.woot.com/offers/walkers-rechargeable-lightweight-hunting-earmuffs-3",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/040d1251-6183-466b-929b-24aa7aa52f48._AC_SR882,441_.png",
+  "price": 40.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 199.99,
+      "url": "https://sport.woot.com/offers/walkers-rechargeable-lightweight-hunting-earmuffs-3",
+      "checked_at": "2026-12-01T01:05:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 79,
+  "posted_at": "2026-12-01T01:05:00-05:00",
+  "checked_at": "2026-12-01T01:05:00-05:00",
+  "writeup": "Walker's rechargeable earmuffs are $40.99 at Woot, against a $199.99 Woot list price. Only one was left when first seen, with a limit of 10 per customer. No independent in-stock retailer was found, so the savings shown are against Woot's own list price rather than another store.",
+  "condition": "New",
+  "amazon_asin": "B08ZG8VMZT",
+  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
+  "amazon_match_checked_at": "2026-12-01T01:05:00-05:00",
+  "kind": "new"
+}
