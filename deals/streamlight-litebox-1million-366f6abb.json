@@ -8,17 +8,17 @@
       "store": "Woot list price",
       "price": 659,
       "url": "https://sport.woot.com/offers/streamlight-litebox-1million-2",
-      "checked_at": "2026-12-01T01:04:00-05:00",
+      "checked_at": "2026-12-01T01:05:02-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 79,
-  "posted_at": "2026-12-01T01:05:00-05:00",
-  "checked_at": "2026-12-01T01:04:00-05:00",
+  "posted_at": "2026-12-01T01:05:02-05:00",
+  "checked_at": "2026-12-01T01:05:02-05:00",
   "writeup": "The Streamlight LiteBox 1Million rechargeable search light is $131.99 at Woot, 79% off the $659.00 Woot list price. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list. Woot doesn't state condition, and only about one unit was showing when we saw it, with a limit of 10 per customer.",
   "amazon_asin": "B0GZX4RJ32",
   "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
-  "amazon_match_checked_at": "2026-12-01T01:04:00-05:00"
+  "amazon_match_checked_at": "2026-12-01T01:05:02-05:00"
 }
