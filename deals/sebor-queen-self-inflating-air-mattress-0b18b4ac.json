@@ -1,0 +1,26 @@
+{
+  "title": "Sebor Queen Self-Inflating Air Mattress",
+  "woot_url": "https://sport.woot.com/offers/sebor-queen-self-inflating-air-mattress",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/cb759e38-8693-48b3-81d6-928371100600._AC_SR882,441_.png",
+  "price": 51.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 99.99,
+      "url": "https://sport.woot.com/offers/sebor-queen-self-inflating-air-mattress",
+      "checked_at": "2026-12-01T01:11:35-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 48,
+  "posted_at": "2026-12-01T01:11:35-05:00",
+  "checked_at": "2026-12-01T01:11:35-05:00",
+  "writeup": "The Sebor Queen self-inflating air mattress is $51.99 at Woot, 48% off the $99.99 Woot list price. No independent in-stock retailer carrying the exact mattress turned up, so the comparison shown is Woot's own list price. It inflates itself rather than needing a pump, and Woot limits it to 3 per customer.",
+  "condition": "New",
+  "amazon_asin": "B0H3KWBXNC",
+  "amazon_match_notes": "ASIN from Woot offer data, verified by the upstream checker",
+  "amazon_match_checked_at": "2026-12-01T01:11:35-05:00",
+  "kind": "new"
+}
