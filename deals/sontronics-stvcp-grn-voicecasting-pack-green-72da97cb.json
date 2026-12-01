@@ -8,19 +8,19 @@
       "store": "Woot list price",
       "price": 299.99,
       "url": "https://sellout.woot.com/offers/sontronics-stvcp-grn-voicecasting-pack-green",
-      "checked_at": "2026-12-01T12:52:32-05:00",
+      "checked_at": "2026-12-01T13:17:21-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 58,
-  "posted_at": "2026-12-01T12:52:32-05:00",
-  "checked_at": "2026-12-01T12:52:32-05:00",
-  "writeup": "The Sontronics Voicecasting Pack in green bundles a mic kit aimed at podcasters, streamers and voiceover work, and Woot has it for $123.99. Woot lists the pack at $299.99, and no independent in-stock retailer was found, so the savings shown are against Woot's own list price. Limit 3 per customer, with about 3 showing.",
+  "posted_at": "2026-12-01T13:17:21-05:00",
+  "checked_at": "2026-12-01T13:17:21-05:00",
+  "writeup": "The Sontronics STVCP-GRN Voicecasting Pack in green is $123.99 at Woot, a bundle built around a Sontronics microphone for podcasting and voiceover. Woot lists it at $299.99, and no independent in-stock retailer was found, so the savings shown are against Woot's own list price. Limit 3 per customer, with 3+ showing.",
   "condition": "New",
   "amazon_asin": "B0CLYSDBH8",
   "amazon_match_notes": "ASIN from Woot offer data, verified by upstream check",
-  "amazon_match_checked_at": "2026-12-01T12:52:32-05:00",
+  "amazon_match_checked_at": "2026-12-01T13:17:21-05:00",
   "kind": "new"
 }
