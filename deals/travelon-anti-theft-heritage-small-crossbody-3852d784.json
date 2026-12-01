@@ -8,18 +8,19 @@
       "store": "Woot list price",
       "price": 61,
       "url": "https://sellout.woot.com/offers/travelon-anti-theft-heritage-small-crossbody",
-      "checked_at": "2026-12-01T12:18:25-05:00",
+      "checked_at": "2026-12-01T12:39:12-05:00",
       "notes": "Woot's own list/compare price; no independent in-stock retailer found",
       "available": true,
       "matching": true
     }
   ],
   "pct_below": 76,
-  "posted_at": "2026-12-01T12:18:25-05:00",
-  "checked_at": "2026-12-01T12:18:25-05:00",
-  "writeup": "Travelon's Heritage small crossbody is part of the brand's anti-theft line, built for crowded streets and travel days. Woot has it at $14.27, about 76% under Woot's own $61 list price. Only one was showing when we checked, with a limit of 3 per customer. No independent store listing was found, so the comparison is to Woot's list price only.",
+  "posted_at": "2026-12-01T12:39:12-05:00",
+  "checked_at": "2026-12-01T12:39:12-05:00",
+  "writeup": "Travelon's Anti-Theft Heritage small crossbody is $14.27 at Woot, about 76% under Woot's $61 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. The bag is built around Travelon's anti-theft features, and Woot limits purchases to 3 per customer with very little stock showing when we checked.",
   "condition": "New",
   "amazon_asin": "B06XC1THV5",
-  "amazon_match_notes": "ASIN verified in Woot payload",
-  "amazon_match_checked_at": "2026-12-01T12:18:25-05:00"
+  "amazon_match_notes": "ASIN from the Woot offer payload (Travelon Anti-Theft Heritage Small Crossbody).",
+  "amazon_match_checked_at": "2026-12-01T12:39:12-05:00",
+  "kind": "new"
 }
