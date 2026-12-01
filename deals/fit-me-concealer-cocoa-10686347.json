@@ -1,0 +1,26 @@
+{
+  "title": "Fit Me Concealer Cocoa",
+  "woot_url": "https://sellout.woot.com/offers/fit-me-concealer-cocoa",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/497b8345-9a4e-402e-9892-b28ea361232a._AC_SR882,441_.png",
+  "price": 5.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 9.99,
+      "url": "https://sellout.woot.com/offers/fit-me-concealer-cocoa",
+      "checked_at": "2026-12-01T12:53:25-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 40,
+  "posted_at": "2026-12-01T12:53:25-05:00",
+  "checked_at": "2026-12-01T12:53:25-05:00",
+  "writeup": "This is a tube of Fit Me concealer in the Cocoa shade, a deeper tone for covering blemishes and under-eye circles with a lightweight, natural finish. Woot has it at $5.99 against a $9.99 Woot list price, about 40% off that list. Stock showed 3 or more when we checked, with a limit of 3 per customer.",
+  "condition": "New",
+  "amazon_asin": "B07DHSXGL6",
+  "amazon_match_notes": "ASIN supplied by verified Woot payload",
+  "amazon_match_checked_at": "2026-12-01T12:53:25-05:00",
+  "kind": "new"
+}
