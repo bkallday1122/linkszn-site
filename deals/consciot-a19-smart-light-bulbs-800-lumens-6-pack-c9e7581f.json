@@ -1,0 +1,26 @@
+{
+  "title": "Consciot A19 Smart Light Bulbs, 800 Lumens, 6-Pack",
+  "woot_url": "https://sellout.woot.com/offers/consciot-a19-smart-light-bulbs-800-lumens-6-pack",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/e2f890d1-bb81-4dfd-954c-d894fa07ab0d._AC_SR882,441_.png",
+  "price": 13.3,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 38.99,
+      "url": "https://sellout.woot.com/offers/consciot-a19-smart-light-bulbs-800-lumens-6-pack",
+      "checked_at": "2026-12-01T12:48:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 65,
+  "posted_at": "2026-12-01T12:48:00-05:00",
+  "checked_at": "2026-12-01T12:48:00-05:00",
+  "writeup": "Six Consciot A19 smart bulbs at 800 lumens each come to $13.30 at Woot, about 65% under Woot's $38.99 list price, which works out to roughly $2.22 a bulb. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot caps this at 3 per customer and the counter showed 3 left.",
+  "condition": "New",
+  "amazon_asin": "B0G6YFQDFW",
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified by the upstream checker.",
+  "amazon_match_checked_at": "2026-12-01T12:48:00-05:00",
+  "kind": "new"
+}
