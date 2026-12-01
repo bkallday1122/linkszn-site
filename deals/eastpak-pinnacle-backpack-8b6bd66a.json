@@ -1,0 +1,26 @@
+{
+  "title": "Eastpak Pinnacle Backpack",
+  "woot_url": "https://sellout.woot.com/offers/eastpak-pinnacle-backpack-1",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/003702a9-5a57-4b22-bd95-d23d87c62f7f._AC_SR882,441_.png",
+  "price": 22.94,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 63.75,
+      "url": "https://sellout.woot.com/offers/eastpak-pinnacle-backpack-1",
+      "checked_at": "2026-11-30T21:35:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 64,
+  "posted_at": "2026-11-30T21:35:00-05:00",
+  "checked_at": "2026-11-30T21:35:00-05:00",
+  "writeup": "The Eastpak Pinnacle is the brand's heavy-duty backpack with a padded laptop sleeve, a large main compartment and Eastpak's 30-year limited warranty on the bag. Woot has it at $22.94, 64% off Woot's $63.75 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot limits purchases to 10 per customer.",
+  "condition": "New",
+  "amazon_asin": "B00MGONQ40",
+  "amazon_match_notes": "ASIN from the Woot offer payload (Eastpak Pinnacle Backpack).",
+  "amazon_match_checked_at": "2026-11-30T21:35:00-05:00",
+  "kind": "new"
+}
