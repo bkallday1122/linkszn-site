@@ -1,0 +1,26 @@
+{
+  "title": "Sunny Health & Fitness Slim High-Density Yoga Mat",
+  "woot_url": "https://sport.woot.com/offers/sunny-health-fitness-slim-high-density-yoga-mat-3",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/78598532-c7e0-415c-aa7d-ec526c54bc46._AC_SR882,441_.png",
+  "price": 8.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 29.99,
+      "url": "https://sport.woot.com/offers/sunny-health-fitness-slim-high-density-yoga-mat-3",
+      "checked_at": "2026-12-01T11:27:30-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 70,
+  "posted_at": "2026-12-01T11:28:00-05:00",
+  "checked_at": "2026-12-01T11:27:30-05:00",
+  "writeup": "Sunny Health & Fitness's slim high-density yoga mat is $8.99 at Woot, 70% off the $29.99 Woot list price, about $21 saved. No independent in-stock retailer turned up for a store comparison, so the savings shown are against Woot's own list price only. Woot shows 3+ left with a limit of 3 per customer.",
+  "condition": "New",
+  "amazon_asin": "B0016BWUGE",
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified by the price checker.",
+  "amazon_match_checked_at": "2026-12-01T11:27:30-05:00",
+  "kind": "new"
+}
