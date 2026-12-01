@@ -1,0 +1,15 @@
+{
+  "title": "Amazon eero 6 mesh wifi add-on extender (requires an existing eero system)",
+  "source": "amazon",
+  "source_url": "https://www.amazon.com/dp/B085VQVPJK?tag=linksznn-20",
+  "image": "https://m.media-amazon.com/images/I/41zvtCymtnL.jpg",
+  "price": 49.99,
+  "comparisons": [],
+  "posted_at": "2026-12-01T14:48:01-05:00",
+  "checked_at": "2026-12-01T14:36:00-05:00",
+  "writeup": "The eero 6 extender is a Wi-Fi 6 add-on node for filling a dead spot, such as a basement or far bedroom, in a home that already runs an eero network. It cannot work alone and needs an existing eero system. One owner reported 160 to 200 Mbps in a basement through an extender, while a reviewer measured 250 to 350 Mbps over a wireless hop versus 500 to 700 Mbps straight off the router. It shares one 5 GHz radio with its backhaul, so placing it midway matters. It is $49.99 new.",
+  "category": "Useful pick",
+  "condition": "new",
+  "amazon_asin": "B085VQVPJK",
+  "kind": "useful_pick"
+}
