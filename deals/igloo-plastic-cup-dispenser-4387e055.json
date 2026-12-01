@@ -1,0 +1,26 @@
+{
+  "title": "Igloo Plastic Cup Dispenser",
+  "woot_url": "https://sport.woot.com/offers/igloo-plastic-cup-dispenser-1",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/d064fb23-c106-4583-b4c0-acffdd7dcefd._AC_SR882,441_.png",
+  "price": 7.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 30.99,
+      "url": "https://sport.woot.com/offers/igloo-plastic-cup-dispenser-1",
+      "checked_at": "2026-12-01T01:05:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 74,
+  "posted_at": "2026-12-01T01:05:00-05:00",
+  "checked_at": "2026-12-01T01:05:00-05:00",
+  "writeup": "A classic Igloo plastic cup dispenser, $7.99 at Woot against a $30.99 Woot list price. Quantity is limited to 10 per customer. No independent in-stock retailer was found, so the savings shown are against Woot's own list price rather than another store.",
+  "condition": "New",
+  "amazon_asin": "B00004RHLS",
+  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
+  "amazon_match_checked_at": "2026-12-01T01:05:00-05:00",
+  "kind": "new"
+}
