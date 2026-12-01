@@ -1,0 +1,26 @@
+{
+  "title": "Amazon Basics 27\" Gaming Monitor",
+  "woot_url": "https://computers.woot.com/offers/amazon-basics-27-gaming-monitor-5",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/adac5395-f30b-4ea2-90ff-9acee32f10b7._AC_SR882,441_.png",
+  "price": 64.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 139.99,
+      "url": "https://computers.woot.com/offers/amazon-basics-27-gaming-monitor-5",
+      "checked_at": "2026-12-01T01:05:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 53,
+  "posted_at": "2026-12-01T01:05:00-05:00",
+  "checked_at": "2026-12-01T01:05:00-05:00",
+  "writeup": "A 27-inch gaming monitor from Amazon's own Basics line, now $64.99 at Woot against a $139.99 Woot list price. Quantity is limited to 5 per customer. No independent in-stock retailer was found, so the savings shown are against Woot's own list price rather than another store.",
+  "condition": "New",
+  "amazon_asin": "B0CP7SV7XV",
+  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
+  "amazon_match_checked_at": "2026-12-01T01:05:00-05:00",
+  "kind": "new"
+}
