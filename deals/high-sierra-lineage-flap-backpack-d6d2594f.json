@@ -1,0 +1,26 @@
+{
+  "title": "High Sierra Lineage Flap Backpack",
+  "woot_url": "https://home.woot.com/offers/high-sierra-lineage-flap-backpack",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/947dd208-df1f-4605-9340-a5c58d7058a4._AC_SR882,441_.png",
+  "price": 17.99,
+  "comparisons": [
+    {
+      "store": "Empire Luggage Center",
+      "price": 69.99,
+      "url": "https://www.empireluggagecenter.com/products/high-sierra-lineage-flap-backpack",
+      "checked_at": "2026-12-02T01:07:44-05:00",
+      "notes": "live page fetch; same model in stock",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 74,
+  "posted_at": "2026-12-02T01:07:44-05:00",
+  "checked_at": "2026-12-02T01:07:44-05:00",
+  "writeup": "The High Sierra Lineage Flap Backpack is $17.99 at Woot, about 74% under the $69.99 Empire Luggage Center charges for the same model. It's a flap-top daypack from a brand known for school and commuter bags. Woot caps purchases at 3 per customer, and 3+ were showing when this was checked.",
+  "condition": "New",
+  "amazon_asin": "B0GXX7Z6NS",
+  "amazon_match_notes": "ASIN verified in payload (amazon_asin_verified).",
+  "amazon_match_checked_at": "2026-12-02T01:07:44-05:00",
+  "kind": "new"
+}
