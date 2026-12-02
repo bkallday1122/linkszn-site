@@ -1,0 +1,26 @@
+{
+  "title": "Antler Essential Tote Bag",
+  "woot_url": "https://home.woot.com/offers/antler-essential-tote-bag-5",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/be34bfa9-282e-41c4-bd20-ada8da3e00e3._AC_SR882,441_.png",
+  "price": 42.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 100,
+      "url": "https://home.woot.com/offers/antler-essential-tote-bag-5",
+      "checked_at": "2026-12-02T01:07:59-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 57,
+  "posted_at": "2026-12-02T01:07:59-05:00",
+  "checked_at": "2026-12-02T01:07:59-05:00",
+  "writeup": "The Antler Essential Tote Bag is $42.99 at Woot, about 57% under Woot's $100 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot limits purchases to 3 per customer, and 3+ were showing when it was first seen at 1:00 AM ET.",
+  "condition": "New",
+  "amazon_asin": "B0FHWRD952",
+  "amazon_match_notes": "ASIN from the Woot offer payload, verified upstream.",
+  "amazon_match_checked_at": "2026-12-02T01:07:59-05:00",
+  "kind": "new"
+}
