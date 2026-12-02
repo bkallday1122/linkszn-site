@@ -1,0 +1,26 @@
+{
+  "title": "High Sierra Swerve Laptop Backpack",
+  "woot_url": "https://home.woot.com/offers/high-sierra-swerve-laptop-backpack-21",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/ed179eda-3ece-44ba-a8ff-513f0c8a2ed7._AC_SR882,441_.png",
+  "price": 22.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 54.99,
+      "url": "https://home.woot.com/offers/high-sierra-swerve-laptop-backpack-21",
+      "checked_at": "2026-12-02T01:04:36-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 58,
+  "posted_at": "2026-12-02T01:04:36-05:00",
+  "checked_at": "2026-12-02T01:04:36-05:00",
+  "writeup": "The High Sierra Swerve is a laptop backpack that Woot has at $22.99 against a $54.99 list price, about 58% off. No independent retailer with the same bag in stock turned up, so the comparison here is Woot's own list price. Woot showed 3+ left with a limit of 3 per customer when it appeared.",
+  "condition": "New",
+  "amazon_asin": "B0B3NCKPH4",
+  "amazon_match_notes": "ASIN from Woot payload, verified by price checker",
+  "amazon_match_checked_at": "2026-12-02T01:04:36-05:00",
+  "kind": "new"
+}
