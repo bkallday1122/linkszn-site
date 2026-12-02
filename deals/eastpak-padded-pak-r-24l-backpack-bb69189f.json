@@ -1,0 +1,26 @@
+{
+  "title": "Eastpak Padded Pak'r 24L Backpack",
+  "woot_url": "https://home.woot.com/offers/eastpak-padded-pakr-24l-backpack-3",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/6b14d283-54b3-467e-9b65-9010385f50bc._AC_SR882,441_.png",
+  "price": 19.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 55,
+      "url": "https://home.woot.com/offers/eastpak-padded-pakr-24l-backpack-3",
+      "checked_at": "2026-12-02T01:06:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 63,
+  "posted_at": "2026-12-02T01:06:00-05:00",
+  "checked_at": "2026-12-02T01:06:00-05:00",
+  "writeup": "The Eastpak Padded Pak'r is a 24-liter backpack with a padded sleeve for a laptop, and Woot has it at $19.99 against a $55 list price, about 63% off. No independent retailer with the same bag in stock turned up, so the comparison here is Woot's own list price. Woot showed 3+ left with a limit of 3 per customer when it appeared.",
+  "condition": "New",
+  "amazon_asin": "B0923331FS",
+  "amazon_match_notes": "ASIN from Woot payload, verified by price checker",
+  "amazon_match_checked_at": "2026-12-02T01:06:00-05:00",
+  "kind": "new"
+}
