@@ -1,0 +1,26 @@
+{
+  "title": "Jessica Simpson Countryside Travel Tote",
+  "woot_url": "https://home.woot.com/offers/jessica-simpson-countryside-travel-tote-1",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/4a552a8e-3d53-4fb2-8e8c-4e0560ee044d._AC_SR882,441_.png",
+  "price": 33.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 69.99,
+      "url": "https://home.woot.com/offers/jessica-simpson-countryside-travel-tote-1",
+      "checked_at": "2026-12-02T01:13:28-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 51,
+  "posted_at": "2026-12-02T01:13:28-05:00",
+  "checked_at": "2026-12-02T01:13:28-05:00",
+  "writeup": "Woot has the Jessica Simpson Countryside Travel Tote at 3.99, about 51% under its 9.99 list price. Woot caps it at 3 per customer, and only a handful were showing when it went up just after 1 AM. No independent in-stock retailer carried it, so the comparison here is Woot's own list price.",
+  "condition": "new",
+  "amazon_asin": "B0GY5SW45L",
+  "amazon_match_notes": "ASIN from Woot payload, verified by scanner",
+  "amazon_match_checked_at": "2026-12-02T01:13:28-05:00",
+  "kind": "new"
+}
