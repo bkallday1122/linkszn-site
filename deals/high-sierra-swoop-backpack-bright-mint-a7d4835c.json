@@ -1,0 +1,26 @@
+{
+  "title": "High Sierra Swoop Backpack, Bright Mint",
+  "woot_url": "https://home.woot.com/offers/high-sierra-swoop-backpack-bright-mint-2",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/f5ec5d85-71b0-4262-b9b1-ef16778f4f3f._AC_SR882,441_.jpg",
+  "price": 19.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 44.99,
+      "url": "https://home.woot.com/offers/high-sierra-swoop-backpack-bright-mint-2",
+      "checked_at": "2026-12-02T01:07:00-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 55,
+  "posted_at": "2026-12-02T01:07:00-05:00",
+  "checked_at": "2026-12-02T01:07:00-05:00",
+  "writeup": "High Sierra's Swoop backpack in bright mint is $19.99 at Woot, about 55% under Woot's $44.99 list price. No independent in-stock retailer was found, so the public comparison is Woot's own list price. Woot caps purchases at 3 per customer, and 3+ were showing when we checked.",
+  "condition": "New",
+  "amazon_asin": "B0GY58KDGC",
+  "amazon_match_notes": "ASIN from the Woot offer payload (High Sierra Swoop Backpack, Bright Mint).",
+  "amazon_match_checked_at": "2026-12-02T01:07:00-05:00",
+  "kind": "new"
+}
