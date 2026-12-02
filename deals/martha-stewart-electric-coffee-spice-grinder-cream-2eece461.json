@@ -1,0 +1,26 @@
+{
+  "title": "Martha Stewart Electric Coffee & Spice Grinder, Cream",
+  "woot_url": "https://home.woot.com/offers/martha-stewart-electric-coffee-spice-grinder-cream-5",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/a718bbcd-8179-4c9a-8783-72c6d24d3f89._AC_SR882,441_.png",
+  "price": 24.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 49.99,
+      "url": "https://home.woot.com/offers/martha-stewart-electric-coffee-spice-grinder-cream-5",
+      "checked_at": "2026-12-02T01:08:43-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 50,
+  "posted_at": "2026-12-02T01:08:43-05:00",
+  "checked_at": "2026-12-02T01:08:43-05:00",
+  "writeup": "This Martha Stewart electric grinder in cream handles both whole coffee beans and dry spices, so one small countertop appliance covers morning grinds and curry-night prep. Woot has it at $24.99 against a $49.99 list price, with a limit of three per customer. No independent retailer was found in stock, so the comparison is Woot's own list price.",
+  "condition": "New",
+  "amazon_asin": "B0GJFVC2L4",
+  "amazon_match_notes": "ASIN from Woot offer data, matches payload verification",
+  "amazon_match_checked_at": "2026-12-02T01:08:43-05:00",
+  "kind": "new"
+}
