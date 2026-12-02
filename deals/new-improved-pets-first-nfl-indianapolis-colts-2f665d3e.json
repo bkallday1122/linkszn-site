@@ -1,0 +1,26 @@
+{
+  "title": "New & Improved Pets First NFL Indianapolis Colts",
+  "woot_url": "https://sellout.woot.com/offers/new-improved-pets-first-nfl-indianapolis-colts",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/ff8d02cf-d401-4e89-837a-be538fcd1c18._AC_SR882,441_.png",
+  "price": 8.99,
+  "comparisons": [
+    {
+      "store": "Woot list price",
+      "price": 14.99,
+      "url": "https://sellout.woot.com/offers/new-improved-pets-first-nfl-indianapolis-colts",
+      "checked_at": "2026-12-01T23:01:40-05:00",
+      "notes": "Woot's own list/compare price; no independent in-stock retailer found",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 40,
+  "posted_at": "2026-12-01T23:01:40-05:00",
+  "checked_at": "2026-12-01T23:01:40-05:00",
+  "writeup": "Pets First's officially licensed Indianapolis Colts pet gear is $8.99 at Woot, 40% under the $14.99 Woot list price. No independent in-stock retailer turned up for this exact item, so the comparison is Woot's own list price. Only one was left when it was first seen, with a limit of 3 per customer.",
+  "condition": "New",
+  "amazon_asin": "B0CPFFV26S",
+  "amazon_match_notes": "ASIN from Woot payload, verified by pipeline",
+  "amazon_match_checked_at": "2026-12-01T23:01:40-05:00",
+  "kind": "new"
+}
