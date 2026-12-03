@@ -1,0 +1,26 @@
+{
+  "title": "Keurig K-Suite Single Cup Brewing System, Medium",
+  "woot_url": "https://www.woot.com/offers/keurig-k-suite-single-cup-brewing-system-medium",
+  "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/58938936-1dd3-4699-b4bb-0fbecf35030e._AC_SR882,441_.png",
+  "price": 34.99,
+  "comparisons": [
+    {
+      "store": "Webstaurantstore",
+      "price": 128.49,
+      "url": "https://www.webstaurantstore.com/keurig-k-suite-hospitality-single-serve-pod-coffee-maker-120v/52AKSUITE.html",
+      "checked_at": "2026-12-02T22:43:42-05:00",
+      "notes": "live page fetch, in stock, Keurig K-Suite hospitality single-serve",
+      "available": true,
+      "matching": true
+    }
+  ],
+  "pct_below": 72,
+  "posted_at": "2026-12-02T22:43:42-05:00",
+  "checked_at": "2026-12-02T22:43:42-05:00",
+  "writeup": "Woot dropped the Keurig K-Suite Single Cup Brewing System to $34.99, down from $49.99 earlier today. It is the commercial-style K-Suite single-serve brewer, and Webstaurantstore currently lists the same model at $128.49. Woot caps this at 3 per customer and showed 3+ left when we checked.",
+  "condition": "New",
+  "amazon_asin": "B0D58HW285",
+  "amazon_match_notes": "ASIN from Woot payload, verified by upstream checker",
+  "amazon_match_checked_at": "2026-12-02T22:43:42-05:00",
+  "kind": "new"
+}
