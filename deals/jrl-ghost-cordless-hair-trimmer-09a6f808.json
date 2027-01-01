@@ -1,11 +1,11 @@
 {
   "title": "JRL Ghost Cordless Hair Trimmer",
-  "woot_url": "https://www.woot.com/offers/jrl-ghost-cordless-hair-trimmer-9",
+  "woot_url": "https://www.woot.com/offers/jrl-ghost-cordless-hair-trimmer-14",
   "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/516ee6a1-01cb-4eff-9d5e-42e0cb53c1f9._AC_SR882,441_.png",
   "price": 69.99,
   "pct_below": 57,
   "posted_at": "2026-11-03T01:19:52-05:00",
-  "checked_at": "2026-11-03T01:15:38-05:00",
+  "checked_at": "2026-12-31T21:53:06-05:00",
   "comparisons": [
     {
       "store": "HaircutClippers",
@@ -17,8 +17,12 @@
       "matching": true
     }
   ],
-  "writeup": "Woot lists this as the JRL Ghost cordless trimmer, but the offer is tied to the JRL Ghost FF2020C-W cordless clipper in white, and Woot's own reviews describe a clipper with guards and an LED display. It is $69.99 new at Woot with a limit of 1 per customer and stock looked thin. HaircutClippers sells the same FF2020C-W clipper for $162.95, so Woot is about 57% less than that in-stock store price.",
+  "writeup": "The white JRL Ghost is back on Woot, new, for $69.99. Woot calls it a cordless trimmer, but its listing matches the FF2020C-W cordless clipper, which reviewers describe as having guards and an LED display. Woot shows 1 available, with a limit of 1 per customer. Our earlier November 3, 2026 check found the same FF2020C-W at HaircutClippers for $162.95; that other-store price has not been rechecked for this restock.",
   "amazon_asin": "B0DX47MGRW",
   "amazon_match_notes": "ASIN from the Woot offer data, verified by the price checker as the JRL Ghost FF2020C-W clipper (UPC 6935481304818).",
-  "amazon_match_checked_at": "2026-11-03T01:15:38-05:00"
+  "amazon_match_checked_at": "2026-11-03T01:15:38-05:00",
+  "condition": "New",
+  "kind": "restock",
+  "expires_at": "2027-01-04T01:00:00-05:00",
+  "notes": "Woot stock and price checked Dec 31, 2026 at 9:53 PM ET. Woot quantity shown: 1. Limit 1 per customer. No promo code shown on the Woot offer page. Other stores' prices and availability were not rechecked; the price-check table retains their original check dates."
 }

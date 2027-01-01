@@ -1,12 +1,12 @@
 {
   "title": "Kensington High Clarity Privacy Screen",
-  "woot_url": "https://computers.woot.com/offers/kensington-high-clarity-privacy-screen-7",
+  "woot_url": "https://computers.woot.com/offers/kensington-high-clarity-privacy-screen-8",
   "image": "https://images-na.ssl-images-amazon.com/images/S/mediaservice.woot.com/ece597c0-dc69-4777-bcc8-3aeb37cb0867._AC_SR882,441_.png",
-  "price": 24.99,
+  "price": 27.99,
   "condition": "New",
-  "pct_below": 71,
+  "pct_below": 67,
   "posted_at": "2026-11-13T11:42:14-05:00",
-  "checked_at": "2026-11-13T11:38:54-05:00",
+  "checked_at": "2026-12-31T21:53:06-05:00",
   "amazon_asin": "B0FPCK5V1D",
   "amazon_match_notes": "Verified exact match: ASIN B0FPCK5V1D is the Kensington High Clarity privacy screen, model HC238A169A, 23.8-inch 16:9, UPC 085896007319.",
   "amazon_match_checked_at": "2026-11-13T11:38:54-05:00",
@@ -21,5 +21,8 @@
       "matching": true
     }
   ],
-  "writeup": "Kensington's High Clarity privacy screen, model HC238A169A, is a 23.8-inch 16:9 filter confirmed by UPC 085896007319. Woot has this new screen for $24.99. B&H Photo lists the same HC238A169A in stock at $86.65, so this is about 71% less, or $62 off. Woot is showing 10+ left, with a limit of 10 per customer."
+  "writeup": "Kensington's new High Clarity privacy screen, model HC238A169A, is back on Woot for $27.99. The filter fits 23.8-inch 16:9 widescreen monitors and can be installed with frameless tab holders or double-sided tape. Woot shows 10 available, with a limit of 10 per customer. On our earlier November 13, 2026 check, B&H Photo had the same screen for $86.65; that comparison was reused and the other store was not checked again for this restock.",
+  "kind": "restock",
+  "expires_at": "2027-01-04T01:00:00-05:00",
+  "notes": "Woot stock and price checked Dec 31, 2026 at 9:53 PM ET. Woot quantity shown: 10. Limit 10 per customer. No promo code shown on the Woot offer page. Other stores' prices and availability were not rechecked; the price-check table retains their original check dates."
 }
